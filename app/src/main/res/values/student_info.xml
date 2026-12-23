@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Student details for the About page. The picture is res/drawable-nodpi/student_photo.png. -->
+<resources>
+    <string name="student_name">ANAS BAHARI BIN MOHAMED MUSLI</string>
+    <string name="student_id">2021719989</string>
+    <string name="website_url">https://github.com/Anas-Bahari/BilLetrik</string>
+    <string name="copyright">© 2026 ANAS BAHARI BIN MOHAMED MUSLI. All rights reserved.</string>
+    <string name="course">ICT602 – Mobile Technology and Development</string>
+</resources>

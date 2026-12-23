@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#14304F</color>
+    <color name="navy_dark">#0D2238</color>
+    <color name="amber">#F5B301</color>
+    <color name="amber_light">#FFF3CF</color>
+    <color name="background">#F3F5F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#1B2733</color>
+    <color name="text_muted">#566473</color>
+    <color name="line">#DCE2E9</color>
+    <color name="error">#B3261E</color>
+    <color name="link">#1A5FB4</color>
+</resources>

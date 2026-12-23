@@ -1,0 +1,12 @@
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+.DS_Store
+captures/
+
+# Signing key and its passwords: never push these
+*.jks
+*.keystore
+keystore.properties

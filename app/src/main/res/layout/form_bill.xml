@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/layoutMonth"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="@string/label_month"
+        app:startIconDrawable="@drawable/ic_month">
+
+        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:id="@+id/inputMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/layoutUnits"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="@string/label_units"
+        app:helperText="@string/help_units"
+        app:startIconDrawable="@drawable/ic_bolt"
+        app:suffixText="@string/unit_kwh">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputUnits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:digits="0123456789"
+            android:imeOptions="actionDone"
+            android:inputType="number"
+            android:maxLength="4" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout
+        style="@style/Row"
+        android:layout_marginTop="8dp"
+        android:paddingBottom="0dp">
+
+        <TextView
+            style="@style/RowLabel"
+            android:text="@string/label_rebate"
+            android:textAppearance="@style/Text.Heading" />
+
+        <TextView
+            android:id="@+id/textRebateValue"
+            style="@style/RowValue" />
+    </LinearLayout>
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/sliderRebate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/label_rebate"
+        android:stepSize="0.5"
+        android:valueFrom="0"
+        android:valueTo="5" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/help_rebate"
+        android:textAppearance="@style/Text.Label" />
+</merge>

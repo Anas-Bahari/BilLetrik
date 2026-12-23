@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BilLetrik</string>
+    <string name="title_history">Saved bills</string>
+    <string name="title_detail">Bill details</string>
+    <string name="title_edit">Edit bill</string>
+    <string name="title_about">About</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- Input form -->
+    <string name="home_heading">Estimate your monthly bill</string>
+    <string name="home_help">Choose the month, enter the units used, set your rebate, then tap Calculate.</string>
+    <string name="label_month">Month</string>
+    <string name="label_units">Electricity used</string>
+    <string name="unit_kwh">kWh</string>
+    <string name="help_units">Enter a whole number from 1 to 1000. You can find it on your meter or bill.</string>
+    <string name="label_rebate">Rebate</string>
+    <string name="help_rebate">Slide to choose from 0% to 5%.</string>
+    <string name="calculate">Calculate</string>
+    <string name="reset">Reset</string>
+    <string name="error_month">Please choose a month.</string>
+    <string name="error_month_taken">This month already has a saved bill. Choose another month.</string>
+    <string name="error_units_empty">Please enter the units used.</string>
+    <string name="error_units_range">Units must be from 1 to 1000 kWh.</string>
+
+    <!-- Result -->
+    <string name="result_heading">Your estimate</string>
+    <string name="breakdown_line">%1$d kWh × RM %2$s = %3$s</string>
+    <string name="label_total">Total charges</string>
+    <string name="rebate_with_percent">Rebate (%1$s)</string>
+    <string name="minus_amount">− %1$s</string>
+    <string name="label_final">Final cost after rebate</string>
+    <string name="result_notice">This is an estimate. Your real bill may include other charges.</string>
+    <string name="save">Save this bill</string>
+    <string name="saved">Bill saved.</string>
+    <string name="view">View</string>
+    <string name="replace">Replace</string>
+    <string name="replace_title">Replace the %1$s bill?</string>
+    <string name="replace_message">%1$s already has a saved bill of %2$s. Replace it with %3$s?</string>
+
+    <!-- Saved bills -->
+    <string name="view_history">View saved bills</string>
+    <string name="history_help">Tap a month to see its details, edit it or delete it.</string>
+    <string name="empty_title">No saved bills yet</string>
+    <string name="empty_help">Calculate a bill and tap Save this bill. It will appear here.</string>
+    <string name="calculate_first">Calculate a bill</string>
+
+    <!-- Details and edit -->
+    <string name="units_value">%1$d kWh</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete this bill?</string>
+    <string name="delete_message">You cannot undo this.</string>
+    <string name="deleted">Bill deleted.</string>
+    <string name="edit_help">Change any value, then tap Update. The cost is calculated again for you.</string>
+    <string name="update">Update</string>
+    <string name="updated">Bill updated.</string>
+
+    <!-- About -->
+    <string name="student_photo">Photo of the student</string>
+    <string name="label_student_name">Full name</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_course">Course</string>
+    <string name="website_heading">App website</string>
+    <string name="error_no_browser">No web browser was found on this phone.</string>
+    <string name="about_app_heading">About this app</string>
+    <string name="about_app">BilLetrik estimates your monthly electricity bill from the units you use. Your bills are stored on this phone only, so the app works without internet.</string>
+    <string name="how_to_heading">How to use the app</string>
+    <string name="how_to">1. On the home page, choose the month.\n\n2. Enter the electricity used in kWh, from 1 to 1000.\n\n3. Slide to set your rebate, from 0% to 5%.\n\n4. Tap Calculate. The total charges and the final cost appear below the buttons.\n\n5. Tap Save this bill to keep it. Each month holds one bill, so the app asks before it replaces an old one.\n\n6. Tap View saved bills to see every month and its final cost.\n\n7. Tap a month to see all its details. From there, tap Edit to change it or Delete to remove it.</string>
+    <string name="rates_heading">Electricity rates</string>
+    <string name="rates">1 – 200 kWh: 21.8 sen per kWh\n201 – 300 kWh: 33.4 sen per kWh\n301 – 600 kWh: 51.6 sen per kWh\n601 – 1000 kWh: 54.6 sen per kWh\n\nFinal cost = total charges − (total charges × rebate %)</string>
+</resources>
